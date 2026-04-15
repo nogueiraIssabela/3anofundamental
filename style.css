@@ -1,0 +1,86 @@
+h1 {
+    text-align: center;
+    font-size: 6vh; 
+    margin-top: 5vh;
+    letter-spacing: 0.5vh;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0a1a2f;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+h3 {
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 3vh;
+}
+
+h4 {
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 3.5vh;
+}
+
+.botoes {
+    display: flex;
+    justify-content: center;
+    gap: 2vh;
+    flex-wrap: wrap;
+}
+
+button {
+    background-color: #0a1a2f;
+    color: white;
+    border: none;
+    padding: 1.5vh 2vh;
+    border-radius: 1.5vh;
+    font-size: 2vh;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #163a5f;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 5vh 3vh;
+    background-color: rgba(255, 255, 255, 0.05);
+    border-radius: 4vh;
+    box-shadow: 0 0 4vh rgba(0, 0, 0, 0.3);
+}
+
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 4vh;
+    letter-spacing: 0.3vh;
+  }
+
+  .botoes {
+    flex-direction: column; /* agora funciona */
+    gap: 1.5vh;
+  }
+
+  button {
+    width: 100%;
+    font-size: 2.2vh;
+    padding: 2vh;
+  }
+
+  .container {
+    padding: 4vh 2vh;
+  }
+}
